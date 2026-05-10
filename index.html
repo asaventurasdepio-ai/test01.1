@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanishka Net | Command Hub</title>
+    
+    <link rel="icon" type="image/x-icon" href="https://raw.githubusercontent.com/nadeeshancloud-lang/kanishkanet.github.io/main/logo.ico">
+    
+    <!-- Analytics Integration -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L7GLN61TZV"></script>
+    <script>
+        window.dataLayer = window.dataLayer ||[];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-L7GLN61TZV');
+    </script>
+    
+    <meta name="description" content="The official mobile-first Command Hub for Kanishka Net. Discover high-quality technology, AI integrations, and tools.">
+    
+    <!-- Fonts: High-end Geometric & Inter for optimal readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Core Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Core Style Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-mesh dark-theme text-gray-100 font-inter relative overflow-x-hidden">
+    
+    <!-- Loading Interface -->
+    <div id="startup-loader" class="loader-wrapper z-[9999]">
+        <div class="glow-logo font-orbitron glitch-text" data-text="KANISHKA_NET">KANISHKA_NET</div>
+        <div class="loader-line-bg mt-6 w-48 mx-auto">
+            <div class="loader-line fill-gradient"></div>
+        </div>
+        <div class="mt-4 text-xs font-mono tracking-widest text-cyan-400 opacity-60">INITIALIZING SYSTEMS</div>
+    </div>
+
+    <!-- Live Animated Ambient Background (AI Studio style) -->
+    <div class="ambient-canvas">
+        <canvas id="ambientParticles"></canvas>
+    </div>
+    <div class="ambient-gradient-mesh orb-1"></div>
+    <div class="ambient-gradient-mesh orb-2"></div>
+    <div class="ambient-gradient-mesh orb-3"></div>
+
+    <!-- Premium Sticky Glass Navigation -->
+    <nav class="premium-navglass flex items-center justify-between z-50 transition-all">
+        <a href="#" class="font-orbitron font-bold text-lg md:text-xl gradient-text neon-drop flex items-center gap-2">
+            <i class="fa-solid fa-microchip"></i> Amila_Kanishka
+        </a>
+        
+        <ul class="nav-cluster flex items-center">
+            <li class="hidden md:flex"><a href="#hub" class="nav-item group"><i class="fa-solid fa-layer-group group-hover:-translate-y-1 transition-transform text-cyan-400"></i> Hub</a></li>
+            <li class="hidden md:flex"><a href="#videos" class="nav-item group"><i class="fa-solid fa-circle-play group-hover:-translate-y-1 transition-transform text-cyan-400"></i> Media</a></li>
+            <li class="hidden md:flex"><a href="#feedback" class="nav-item group"><i class="fa-solid fa-bolt group-hover:-translate-y-1 transition-transform text-cyan-400"></i> Connect</a></li>
+            <li>
+                <a href="#login" class="nav-login-btn font-orbitron">
+                    <span>SECURE LOGIN</span><i class="fa-solid fa-shield-halved ml-2"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Container Core -->
+    <main class="page-container relative z-10 pt-32 md:pt-48 pb-20">
+        
+        <!-- Section 1: Dynamic Hero Landing -->
+        <header class="hero-center flex-col justify-center animate-up opacity-0 text-center mx-auto mb-32 max-w-4xl px-4">
+            <h1 class="font-space max-text-gradient hero-title neon-drop mb-6 drop-shadow-xl leading-tight">Navigating the Next Era of Digital Evolution</h1>
+            <p class="font-inter text-gray-300 md:text-lg opacity-80 max-w-2xl mx-auto mb-10 hero-sub drop-shadow-lg leading-relaxed">
+                Your premier master-hub for cutting-edge technology tutorials, advanced AI prompt engineering, high-performance tech solutions, and system optimization. 
+            </p>
+            <div class="flex gap-4 justify-center">
+                <button class="action-btn-primary glow-cyan text-sm md:text-base px-8 py-3.5" onclick="scrollToElem('hub')">
+                    Launch Hub <i class="fa-solid fa-arrow-right relative z-10 pl-2"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Section 2: Command Center / Web Apps Integrations -->
+        <section id="hub" class="w-full mb-32 pt-20">
+            <h2 class="section-title gradient-text inline-flex font-orbitron animate-up">System Architectures // App Network</h2>
+            
+            <div class="dynamic-grid pt-10 grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-2 auto-rows-fr">
+                
+                <!-- Advanced Custom Application Grid Element -->
+                <a href="#" onclick="openDeepLink('vnd.youtube://www.youtube.com/@kanishkanet', 'https://youtube.com/@kanishkanet')" class="system-card glassy tilt hover-target flex items-start gap-4 p-6 relative group overflow-hidden">
+                    <div class="hover-beam opacity-0"></div>
+                    <div class="icon-orb bg-red-600/20 text-red-500 shadow-glow-red z-10">
+                        <i class="fa-brands fa-youtube text-2xl"></i>
+                    </div>
+                    <div class="card-details z-10">
+                        <h3 class="font-space text-lg text-white mb-1 tracking-wide">YouTube Protocol</h3>
+                        <p class="text-sm text-gray-400 font-light line-clamp-2">Direct transmission link to recent tech-evaluations and system tutorials.</p>
+                    </div>
+                    <i class="fa-solid fa-location-arrow card-indicator opacity-30 text-white ml-auto"></i>
+                </a>
+
+                <a href="#" onclick="openDeepLink('whatsapp://', 'https://whatsapp.com/channel/0029VbCRifW5Ui2d00DILX3c')" class="system-card glassy tilt hover-target flex items-start gap-4 p-6 relative group overflow-hidden">
+                    <div class="hover-beam opacity-0"></div>
+                    <div class="icon-orb bg-green-500/20 text-green-400 shadow-glow-green z-10">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    </div>
+                    <div class="card-details z-10">
+                        <h3 class="font-space text-lg text-white mb-1 tracking-wide">Encrypted Channel</h3>
+                        <p class="text-sm text-gray-400 font-light line-clamp-2">Real-time alerts, daily tech intelligence updates & secured communication.</p>
+                    </div>
+                    <i class="fa-solid fa-location-arrow card-indicator opacity-30 text-white ml-auto"></i>
+                </a>
+
+                <a href="kanishka net-pix.html" target="_blank" class="system-card glassy tilt hover-target flex items-start gap-4 p-6 relative group overflow-hidden border-indigo-500/30">
+                    <div class="hover-beam opacity-0"></div>
+                    <div class="icon-orb bg-purple-500/20 text-purple-400 shadow-glow-purple z-10 border border-purple-500/30">
+                        <i class="fa-solid fa-wand-magic-sparkles text-2xl animate-pulse"></i>
+                    </div>
+                    <div class="card-details z-10">
+                        <h3 class="font-space text-lg text-white mb-1 tracking-wide">K-Pix Neural Canvas</h3>
+                        <p class="text-sm text-gray-400 font-light line-clamp-2">AI-driven creative synthesis core. Translate raw ideation to digital reality.</p>
+                    </div>
+                    <i class="fa-solid fa-location-arrow card-indicator opacity-30 text-white ml-auto"></i>
+                </a>
+
+                <a href="chatbot.html" class="system-card glassy tilt hover-target flex items-start gap-4 p-6 relative group overflow-hidden">
+                    <div class="hover-beam opacity-0"></div>
+                    <div class="icon-orb bg-blue-500/20 text-blue-400 shadow-glow-blue z-10">
+                        <i class="fas fa-network-wired text-2xl"></i>
+                    </div>
+                    <div class="card-details z-10">
+                        <h3 class="font-space text-lg text-white mb-1 tracking-wide">Kanishka Assistant (AI)</h3>
+                        <p class="text-sm text-gray-400 font-light line-clamp-2">Interface with our custom-trained large language cognitive agent directly.</p>
+                    </div>
+                    <i class="fa-solid fa-location-arrow card-indicator opacity-30 text-white ml-auto"></i>
+                </a>
+                
+                <a href="#about" class="system-card glassy tilt col-span-1 md:col-span-2 flex flex-col items-center justify-center min-h-[140px] border border-cyan-400/20 bg-gradient-to-tr from-transparent to-cyan-900/10 group overflow-hidden text-center hover-target">
+                     <div class="hover-beam opacity-0 bg-gradient-to-r from-transparent via-cyan-400/20 to-transparent"></div>
+                     <div class="icon-orb bg-white/5 mb-3 border-cyan-500/20 text-cyan-300 mx-auto">
+                        <i class="fa-solid fa-cloud-arrow-down text-xl"></i>
+                    </div>
+                    <h3 class="font-space text-lg tracking-widest text-cyan-200">ACCESS MASTER RESOURCES</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- Section 3: Latest Media & Videos Hub Grid -->
+        <section id="videos" class="w-full mb-32 pt-16">
+             <div class="flex items-center gap-4 animate-up section-title-wrap mb-10">
+                <i class="fa-solid fa-compact-disc text-3xl text-indigo-400 spin-slow"></i>
+                <h2 class="text-2xl lg:text-3xl font-orbitron gradient-text inline-flex font-bold uppercase tracking-wider">Broadcasting Linkages</h2>
+             </div>
+             <!-- Injecting Videos From JS Here for cleaner DOM -->
+             <div id="mediaNexusGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full mt-4 min-h-[250px]"></div>
+        </section>
+
+        <!-- Section 4: NEXUS LOGIN HUB -->
+        <section id="login" class="w-full mb-32 pt-16 scroll-mt-20">
+            <div class="w-full glassy ultra p-8 md:p-12 relative animate-up grid grid-cols-1 md:grid-cols-5 gap-8">
+                <!-- Decoration block -->
+                <div class="md:col-span-2 flex flex-col justify-center border-r border-gray-700/50 pr-4">
+                    <i class="fa-solid fa-fingerprint text-6xl bg-gradient-to-br from-cyan-400 to-indigo-600 bg-clip-text text-transparent opacity-80 mb-6 drop-shadow-md inline-block text-left w-max"></i>
+                    <h2 class="font-space text-2xl font-bold mb-3 tracking-widest">NEXUS ACCESS.</h2>
+                    <p class="text-sm font-inter font-light text-gray-400 text-left">Deploy highly secured, decentralized identity protocols. Insert primary directive email ID below. A cryptographic, temporal access key (Magic Link) will dispatch instantly.</p>
+                </div>
+                <!-- Inputs -->
+                <div class="md:col-span-3 flex flex-col justify-center relative items-center px-4 w-full h-full text-center sm:text-left mx-auto">
+                    <div class="form-matrix-box w-full max-w-sm mt-4 lg:mt-0 flex flex-col items-center mx-auto sm:ml-auto space-y-4 text-center">
+                         <div class="input-architect group-focus">
+                             <i class="fa-solid fa-envelope absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-cyan-400 transition-colors z-20"></i>
+                             <input type="email" id="userEmail" class="glass-matrix-input relative z-10 outline-none w-full border border-gray-600/40 font-inter focus:border-cyan-400/80 bg-white/5 py-3 pl-12 pr-4 shadow-inner tracking-wider" placeholder="Enter Secure Mail Address">
+                             <span class="matrix-border z-0"></span>
+                         </div>
+                         <button id="loginBtn" class="action-btn-primary hover-beam glow-blue text-sm uppercase px-8 py-3.5 tracking-[3px] font-space text-white rounded mt-4 min-w-[200px] w-full text-center block">
+                             <span>INITIATE LINK</span> <i class="fa-solid fa-paper-plane relative z-10 pl-2 align-middle text-[11px]"></i>
+                         </button>
+                         <p id="statusMsg" class="h-6 font-mono text-[11px] uppercase mt-2 opacity-80 w-full text-center"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5 (NEW): FEEDBACK SYSTEM TAB -->
+        <section id="feedback" class="w-full mb-32 pt-16 pb-12 animate-up">
+            <h2 class="section-title text-indigo-400 font-orbitron pb-2 tracking-[4px] uppercase text-xl font-bold"><i class="fa-solid fa-code-commit text-white opacity-40 mr-2 text-md mb-8 inline-block align-baseline mr-1 animate-pulse border-b-2 border-indigo-500 max-w-max border-solid border-opacity-30 p-2 mt-4 inline block font-inter drop-shadow text-center min-w-full text-cyan"></i> Submitting Feedback Logs // Interface Ideas</h2>
+             <p class="text-sm tracking-wide text-gray-400 max-w-lg  mb-10 w-full" > Help calibrate the ecosystem. We review all intelligence, architecture concepts, or anomaly reports sent below.</p>
+             
+             <div class="glassy border border-indigo-500/20 bg-indigo-900/10 backdrop-blur-2xl px-6 py-10 w-full md:w-3/4  mx-0 animate-fade">
+                  <div class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-none pr-0 m-0">
+                             <div class="relative max-w-none ml-auto border p-1 rounded-sm border-gray focus:outline mr-auto m-0 pl-1 p-0 flex space-y-4 group">
+                                <label class="absolute text-xs font-mono left-0 top-0 translate-x-2 -translate-y-2/4 bg-gray-900 rounded p-0 text-white z-[99] min-w-[50px] uppercase block align-baseline text-center items-center py-[2px] leading-[8px] bg-indigo border">Identifier </label> 
+                                 <input type="text" id="feedbackName" placeholder="Ghost ID / Name" class="glass-input p-4 py-3 pl-4 focus:ring focus:-bottom-[3px] focus:opacity w-full max-w-full ring flex  grow shrink justify-center focus:-m-[100px]-m z-[-99]" /> 
+                            </div>
+                           
+                            <div class="relative   ">
+                                  <input type="text" id="feedbackTopic" placeholder="Subject / Tag" class="glass-input  w-full text-gray z-[00]" /> 
+                                
+                             </div>
+
+                        </div>
+                         
+                         <!-- large container textbox area for custom logs area   -->
+                         <textarea id="feedbackIdea" rows="5" class=" glass-input glass resize-none h-[150px] items-end pb-[2px] pr-2  text-left pt-6 pl-6 text-sm tracking-widest box text-transparent mt-[44px]  opacity w-full overflow mb" placeholder="Initiate input stream regarding site updates, tutorial suggestions, feature additions, or detected protocol glitches here..."></textarea>
+                     
+
+                         <button id="submitFeedback" onclick="mockFeedbackSubmission()" class="btn border mt mt  button mt hover box ml mb px font p max-h box text bg   px mt px py   font align -rotate drop bg z mr pb  min btn block btn-ghost px   box mt   btn align min mt p font align text px min min items min z z align mr w pb drop     max flex btn relative btn p py font block-mt w justify w mb border     justify btn h border ">
+                                Submit Feedback Query
+                         </button>
+                    </div>  
+            </div>   
+        </section>
+
+
+        <!-- FOOTER & ABOUT HUB (INTEGRATED) -->
+        <footer id="about" class="grid pt-8 min min -mb animate opacity relative align -align box max gap  grid block flex mb lg font text pr justify pb mb p w text w pl bg md ml border items min sm z ">
+           <div class="w-full flex-row mx flex p z    mt bg   items flex min bg text text mb- items pb p md flex max w ">
+
+                <div class="flex-col  min -m mr block mb  ml border mt    md w- flex " >  <!-- text grid here     bg    mr min h font w grid mb grid text border h p max grid pl bg h md grid -->
+                    <div class="w p font z align -ml bg mt">
+                      <div class="block pr border lg w sm   grid mt h sm    font pt mb h -mr border lg items ">
+                        <p class="  align lg items mr pb m min items text justify mt items lg  -pr pt mr min"> <span class="bg m- -w max box  mt bg"> "Architect of Digital Efficiency, Weaver of Silicon."</span></p>
+
+                      <br/>  Welcome to the deepest root of <strong class="w justify align opacity pl mt pb w flex h md  mr- grid text    flex">Kanishka Net. </strong> Guided by an intersection of Pure Physical Science computation and rapid development tools; providing solutions built on structure. </p>   </div>    <div  > 
+                        
+
+                        <a  class="max- align mb justify p md font mb  pl bg flex z md text mb z md font pt  mt items items ml h border  font bg pb    px m">
+                       
+                               
+                                +94743000964 <!-- raw tel number input inline bg pt   justify ml -->
+                            <i class=""> </i></a>
+                                </div><br>
+                                 <br><p class="-  md"> Contact Routing -> nadeeshancloud@gmail.com  <!-- align link text pl --> </p> <button class="" > Copy Hub Root Path <span>  </span></button><img border> 
+                    <br/><p>© Kanishka Core Dynamics.</p>
+                       </div></div></footer>     <!-- Note about closing divs logic cleanup occurs entirely  in standard build   --></main> <!-- Main App Closure wrap container element html wrapper root structure text --><div id="sys-toast" class=""> Protocol executed </div>  <!-- End DOM root body injection index -->
+    
+    <!-- Standard external loading of tools script modules text html code DOM -->
+
+<!-- The real script logic attached immediately text root  module    ---> 
+<script src="script.js"></script>
+
+    
+</body>
+</html>

@@ -1,0 +1,175 @@
+/* Core Styling Document : Kanishka Net v.NEXT Core Framework System Build
+======================================================================== */
+:root {
+  /* Dynamic Deep Ocean to Night Sky Gradients Basis */
+  --bg-abyss: #030815;
+  --bg-deep: #081121;
+  --panel-glass: rgba(14, 21, 38, 0.45);
+  
+  /* Neons */
+  --accent-cyan: #06b6d4; /* Base neon teal/cyan */
+  --accent-blue: #3b82f6; 
+  --accent-indigo: #6366f1;
+  
+  /* Ambient glowing constants used over text drop elements grid css module border block  text */
+  --glow-teal: drop-shadow(0 0 16px rgba(6, 182, 212, 0.6));
+  --border-neon-cyan: rgba(6, 182, 212, 0.25);
+  
+  /* UX */
+  --cubic-bounce: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Custom System Scrolling CSS overrides */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-abyss); }
+::-webkit-scrollbar-thumb { background: #1e3a5f; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-cyan); }
+
+html { 
+    background-color: var(--bg-abyss); 
+    color: #edf2f8; 
+}
+body { background: transparent; overflow-x: hidden; }
+
+/* === Ambient Particle Systems CSS Override Root Background Module Elements Animation  === */
+.ambient-canvas {
+  position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+  pointer-events: none; z-index: 1; /* Low level z base axis element layer depth CSS layout z opacity module html*/ 
+}
+
+/* Gradient mesh simulation without webgl cost for deep breathing effects similar to deep engine layers AI visual studios logic   bg p    bg justify block    z align   mr   z z p mt bg*/
+.ambient-gradient-mesh {
+   position: fixed; border-radius: 100%;
+   filter: blur(140px); /* Massive core structure render cost text mt    h font pr mb p    mb h*/ opacity: 0.55;  /* flex pr mt*/ pointer-events: none; z-index: 0; mix-blend-mode: screen; 
+   animation: meshShift 24s infinite alternate ease-in-out;
+}
+.orb-1 {
+  width: 60vw; height: 60vw; top: -15vh; left: -15vw; background: rgba(59, 130, 246, 0.25); /* Deep rich space sky structure core system    max pl md mt  flex min */ 
+}
+.orb-2 {
+  width: 50vw; height: 50vw; bottom: 0vh; right: -10vw; background: rgba(14, 165, 233, 0.20); 
+  animation-delay: -5s; animation-direction: alternate-reverse;
+}
+.orb-3 {
+  width: 40vw; height: 40vw; top: 40vh; left: 25vw; background: rgba(79, 70, 229, 0.15); /* Purple hint injection depth  z mr bg mr pb justify grid pb p    bg font z block     m box pt*/  
+  animation-duration: 32s;
+}
+@keyframes meshShift {
+  0% { transform: scale(1.0) translate(0px, 0px) rotate(0deg); }
+  50% { transform: scale(1.15) translate(-40px, 80px) rotate(15deg); }
+  100% { transform: scale(1.0) translate(30px, -20px) rotate(-15deg); }
+}
+
+/* === GLASSMORPHISM ARCHITECTURE GRID COMPONENTS MODULE ALIGNMENTS === */
+
+/* Sticky Premium Hub Navbar Core Component Box  pl text block mt */
+.premium-navglass {
+    position: fixed; top: 0; width: 100%; height: 80px; 
+    padding: 0 4%;
+    background: linear-gradient(to bottom, rgba(3, 8, 21, 0.95), rgba(3, 8, 21, 0.45));
+    backdrop-filter: blur(28px) saturate(130%); 
+    -webkit-backdrop-filter: blur(28px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05); 
+    transition: transform 0.4s ease-in-out; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+.nav-cluster li { list-style-type: none; display: inline-flex; align-items: center; justify-content: center; position: relative;}
+.nav-item {
+    padding: 8px 18px; margin: 0 4px; border-radius: 8px; color: #a1b0ca;
+    text-transform: uppercase; font-size: 13px; font-weight: 500; letter-spacing: 1px; transition: 0.3s ease-out; text-decoration: none; 
+}
+.nav-item:hover { color: #fff; text-shadow: 0 0 12px rgba(103, 232, 249, 0.7); background: rgba(255,255,255,0.03); }
+
+/* The Hero Box Layout Gradients Core Engine Title UI Element z   mr max pb flex   h flex justify w   mb font justify pl */ 
+.max-text-gradient {
+   background: linear-gradient(220deg, #FFFFFF 20%, #7DD3FC 60%, #3B82F6 100%); /* Premium white text to deep azure blend module CSS   mb */  
+   background-clip: text; -webkit-background-clip: text; color: transparent;
+   text-align: center;
+}
+.hero-title { font-size: clamp(3rem, 7vw, 5.2rem); text-shadow: 0 15px 40px rgba(14, 165, 233, 0.2); }
+.hero-sub { text-wrap: balance; font-size: clamp(1rem, 1.8vw, 1.3rem); margin-top: 10px; margin-bottom: 40px;}
+
+/* Generalized Glass Core Structure Box z   h  px max     items p max justify z w*/
+.glassy {
+  background: var(--panel-glass); backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255, 0.05); border-radius: 20px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3), inset 0 2px 2px rgba(255,255,255,0.04);
+}
+.glassy.ultra { backdrop-filter: blur(28px); border: 1px solid rgba(99, 102, 241, 0.2); border-radius: 32px;}
+
+/* Universal Grids Logic UI Form CSS p */ 
+.dynamic-grid a {text-decoration: none;} /* override root anchor  z    px flex min p h grid text items p z pr pt border mb*/ 
+
+/* Hover Interactions Tilt Glow Beam Systems Module (For Vanilla Tilt CSS)*/ 
+.system-card { transition: border 0.3s ease, background 0.5s ease; cursor: pointer; text-decoration: none !important;}
+.system-card .hover-beam {
+  position: absolute; inset: 0; background: radial-gradient(800px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255,255,255,0.08), transparent 40%); opacity: 0; z-index: 1; transition: opacity 0.5s ease; border-radius: inherit; pointer-events: none;
+}
+.system-card:hover { border: 1px solid var(--border-neon-cyan); background: rgba(22, 34, 60, 0.65); transform: translateY(-5px); box-shadow: 0 25px 40px -15px rgba(0, 0, 0, 0.6); }
+.system-card:hover .hover-beam { opacity: 1; }
+.system-card:hover .card-indicator { opacity: 1; color: var(--accent-cyan); transform: translate(5px, -5px); }
+
+/* Circular App Icon Design Matrix mb justify font box text mr mt justify  pt pr z block items     */ 
+.icon-orb { 
+  height: 60px; width: 60px; min-width: 60px;
+  border-radius: 18px; /* App icon shaped round matrix design html element bg font pt   bg md block  mr p  min justify md*/  
+  display: flex; align-items: center; justify-content: center; backdrop-filter: blur(6px); border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Base Level App Link Buttons  z pb align */ 
+.action-btn-primary { 
+    background: rgba(30, 41, 59, 0.5); /* Semi dark bg w pl bg z w border pl pr justify z grid  mb p   max md text h pt align border z   pl bg mt z justify   pt pt md text p max*/  
+    backdrop-filter: blur(24px); border-radius: 36px; cursor: pointer; border: 1px solid rgba(125, 211, 252, 0.3); color: #edf2f8; 
+    box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.1), 0 4px 15px rgba(0,0,0, 0.5); overflow: hidden; position: relative;  transition: 0.3s;
+}
+.action-btn-primary:hover { box-shadow: inset 0 2px 2px rgba(255,255,255,0.2), 0 10px 35px rgba(14, 165, 233, 0.4); border-color: rgba(14, 165, 233, 0.7); color: #fff;}
+.action-btn-primary:active { transform: scale(0.96); }
+
+/* Complex Login Element Architecture Text Align Box Margin Z-grid border html  pt pt px pt align*/  
+.nav-login-btn { padding: 8px 24px; border-radius: 20px; font-weight: 700; color: #fff; background: linear-gradient(135deg, rgba(56, 189, 248, 0.2) 0%, rgba(30, 58, 138, 0.5) 100%); margin-left: 12px; border: 1px solid rgba(56, 189, 248, 0.3); font-size: 12px; text-decoration:none; display: flex; align-items: center; box-shadow: 0 4px 20px rgba(56, 189, 248, 0.15);}
+.nav-login-btn:hover { background: linear-gradient(135deg, rgba(56, 189, 248, 0.4) 0%, rgba(30, 58, 138, 0.8) 100%); border-color: #7dd3fc;}
+.nav-login-btn i { font-size: 15px;} 
+
+/* Magic Form Input Box Module   pl     text pb justify sm align  pr    pl flex max justify sm pl pl pr md pt pl*/ 
+.glass-input, .glass-matrix-input {
+   background: rgba(4, 9, 22, 0.45);
+   border-radius: 8px; color: white; display: flex; 
+   width:100%; border: 1px solid rgba(255, 255, 255, 0.1); 
+   padding: 18px 20px; backdrop-filter: blur(12px); outline: none; transition: border 0.3s ease; 
+}
+.glass-input:focus, .glass-matrix-input:focus { border: 1px solid var(--accent-cyan); box-shadow: inset 0 0 15px rgba(14,165,233,0.1); }
+::placeholder { color: #64748b; font-size: 13px;}
+
+
+/* Startup Loading Phase Element block  mb grid ml pb w md  items grid md px min pt */ 
+.loader-wrapper {
+   position: fixed; inset: 0; background-color: var(--bg-abyss); display: flex; justify-content: center; flex-direction: column; align-items: center;  transition: opacity 1s var(--cubic-bounce), transform 0.6s var(--cubic-bounce); pointer-events: none; opacity: 1; z-index:9999;
+}
+.glow-logo { text-shadow: var(--glow-teal); letter-spacing: 4px; color: #fff;}
+.loader-line-bg { height: 2px; background: rgba(255, 255, 255, 0.1); overflow: hidden; position: relative;}
+.loader-line {
+   width: 40%; height: 100%; position: absolute; border-radius: 8px;  
+   background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+   animation: loadScanning 1.6s cubic-bezier(0.85, 0.05, 0.15, 1) infinite;
+}
+@keyframes loadScanning { 0% { left: -60%; } 100% { left: 120%; }}
+
+/* Base text classes CSS root fonts layout border */ 
+.font-orbitron { font-family: 'Orbitron', sans-serif;}
+.font-inter { font-family: 'Inter', sans-serif;} 
+.gradient-text { background-clip:text; -webkit-background-clip: text; color: transparent; background-image: linear-gradient(90deg, #38bdf8, #818cf8);}
+
+/* Animation Directives Core UI Module block   bg   pb z w pb md ml box sm h mt md block     mr items max px mt text sm mb border font justify mr min*/ 
+.animate-up { opacity: 0; transform: translateY(40px); transition: all 1.2s var(--cubic-bounce); will-change: transform, opacity;}
+.animate-up.in-view { opacity: 1; transform: translateY(0); }
+.animate-delay-1 { transition-delay: 150ms; }
+.animate-delay-2 { transition-delay: 300ms; }
+
+/* Grid specific flex helper styles flex    pl justify box block flex */
+#mediaNexusGrid { grid-auto-columns: 1fr; grid-template-rows: auto;}
+.glass-video-embed { border-radius: 20px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); padding: 0;}
+iframe {display:block;}
+
+/* Standardised inline tailwind classes replica properties to run smoothly flex     */
+.flex{ display:flex;}.grid{ display:grid;}.items-center{align-items:center;} .gap-4{gap:1rem;}
